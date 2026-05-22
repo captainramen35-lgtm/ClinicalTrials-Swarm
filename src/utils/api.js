@@ -3,7 +3,7 @@
  * Uses Server-Sent Events (SSE) for real-time progress streaming.
  */
 
-const API_BASE = '/api';
+const API_BASE = import.meta.env.VITE_API_BASE || '/api';
 
 /**
  * Start the swarm with a patient profile.
